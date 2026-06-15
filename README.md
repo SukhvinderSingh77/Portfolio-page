@@ -1,8 +1,8 @@
 # Portfolio-page
 
 ## Structure of my portfolio page
-    - Navbar
-    - Hero
+    * Navbar
+    * Hero
     - About
     - Projects
     - Skills
